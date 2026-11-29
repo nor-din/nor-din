@@ -35,7 +35,7 @@ I’m a developer focused on AI-powered systems, intelligent applications, and p
 
 ## Featured Projects
 
-- [PAC-MAN](PAC-MAN) — a Python arcade game project built with game logic, rendering, and interactive gameplay.
+- [PAC-MAN]([PAC-MAN](https://github.com/nor-din/PAC-MAN)) — a Python arcade game project built with game logic, rendering, and interactive gameplay.
 - [project](project) — experiments and tools centered around AI, RAG, and document-based workflows.
 
 ---
